@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;font-size:16px;line-height:1.65;color:#334155;background:#fff}
+header{border-bottom:1px solid #e5e7eb}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#1e293b;font-size:20px;font-weight:600}
+.brand img{height:49px;width:auto}
+nav{margin-left:auto;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a{color:#334155;text-decoration:none}
+nav a:hover,nav a[aria-current]{color:#00a56a}
+.btn{display:inline-block;background:#00d084;color:#fff;border-radius:9999px;padding:12px 28px;text-decoration:none;font-weight:600}
+.btn:hover{background:#00b672}
+main{max-width:1000px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:32px;color:#1e293b;line-height:1.25;margin:0 0 24px}
+h2{font-size:30px;color:#1e293b;line-height:1.25;margin:40px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin:24px 0}
+.card p{margin:0 0 14px}
+figure{margin:0}
+figure img{max-width:100%;height:auto;display:block;margin:0 auto}
+figcaption,.desc{font-size:15px}
+a{color:#334155}
+.pub{margin:0 0 18px}
+footer{border-top:1px solid #e5e7eb;text-align:center;padding:22px 20px;font-size:14px}
