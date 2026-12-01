@@ -20,3 +20,13 @@ figcaption,.desc{font-size:15px}
 a{color:#334155}
 .pub{margin:0 0 18px}
 footer{border-top:1px solid #e5e7eb;text-align:center;padding:22px 20px;font-size:14px}
+
+details.faq{border:1px solid #e5e7eb;border-radius:10px;margin:36px 0 0;background:#fff}
+details.faq>summary{cursor:pointer;list-style:none;padding:18px 24px;font-size:22px;font-weight:600;color:#1e293b;display:flex;justify-content:space-between;align-items:center}
+details.faq>summary::-webkit-details-marker{display:none}
+details.faq>summary::after{content:"+";font-size:28px;line-height:1;color:#00a56a;font-weight:400}
+details.faq[open]>summary::after{content:"\2212"}
+details.faq[open]>summary{border-bottom:1px solid #e5e7eb}
+details.faq>figure,details.faq>.desc{margin-left:24px;margin-right:24px}
+details.faq>figure{margin-top:20px}
+details.faq>.desc{margin-bottom:24px}
