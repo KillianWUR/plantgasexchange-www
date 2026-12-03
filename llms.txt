@@ -1,0 +1,16 @@
+# Beyond The Boundary
+
+> Interactive leaf gas exchange models and publications of the NWO Vidi project "Beyond the boundary: smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture" (project no. 19652), led by Dr. Silvère Vialet-Chabrand at Wageningen University & Research.
+
+The project studies how controlled air circulation inside a plant canopy affects the leaf boundary layer, CO2 supply to the leaf, photosynthesis, leaf temperature and water use in greenhouses and vertical farms. The aim is higher photosynthesis and yield with less supplied CO2.
+
+## Pages
+- [Home: project, purpose and models](https://www.plantgasexchange.com/): project description, purpose, model schematic and how to cite
+- [Publications](https://www.plantgasexchange.com/publications/): papers of the project with DOIs
+
+## Interactive models (run in the browser)
+- [Diurnal model](https://diurnalmodel.plantgasexchange.com/): one-day leaf photosynthesis, stomatal conductance and leaf temperature simulation for four boundary layer conductances in a greenhouse
+- [Profile model](https://profilemodel.plantgasexchange.com/): steady-state photosynthesis, stomatal conductance and leaf temperature at each height in a wheat canopy, with calculated versus infinite boundary layer conductance
+
+## Key reference
+- Dupont et al. (2025), Beyond the boundary: a new road to improve photosynthesis by wind, Journal of Experimental Botany 76(20): 5791-5813, https://doi.org/10.1093/jxb/eraf325

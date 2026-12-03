@@ -30,3 +30,6 @@ details.faq[open]>summary{border-bottom:1px solid #e5e7eb}
 details.faq>figure,details.faq>.desc{margin-left:24px;margin-right:24px}
 details.faq>figure{margin-top:20px}
 details.faq>.desc{margin-bottom:24px}
+h3{font-size:20px;color:#1e293b;margin:28px 0 8px}
+main ul{padding-left:22px}
+main li{margin:0 0 8px}

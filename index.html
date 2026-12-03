@@ -5,6 +5,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leaf gas exchange models try-out - Beyond The Boundary</title>
 <link rel="icon" href="img/logo.png">
+<meta name="description" content="Beyond the Boundary: interactive leaf gas exchange models and publications from the NWO Vidi project on smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture (Wageningen University & Research).">
+<link rel="canonical" href="https://www.plantgasexchange.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beyond the Boundary: leaf gas exchange models">
+<meta property="og:description" content="Beyond the Boundary: interactive leaf gas exchange models and publications from the NWO Vidi project on smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture (Wageningen University & Research).">
+<meta property="og:url" content="https://www.plantgasexchange.com/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://www.plantgasexchange.com/#site",
+   "url": "https://www.plantgasexchange.com/",
+   "name": "Beyond The Boundary",
+   "description": "Beyond the Boundary: interactive leaf gas exchange models and publications from the NWO Vidi project on smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture (Wageningen University & Research).",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://www.plantgasexchange.com/#project",
+   "name": "Beyond the boundary: smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture",
+   "alternateName": "Beyond the Boundary (NWO Vidi)",
+   "description": "Research on how controlled air circulation inside a plant canopy affects the leaf boundary layer, CO2 supply to the leaf, photosynthesis, leaf temperature and water use in greenhouses and vertical farms.",
+   "funder": {
+    "@type": "Organization",
+    "name": "Dutch Research Council (NWO)"
+   },
+   "sponsor": {
+    "@type": "Organization",
+    "name": "Wageningen University & Research"
+   },
+   "identifier": "NWO Vidi project no. 19652",
+   "founder": {
+    "@type": "Person",
+    "name": "Silvère Vialet-Chabrand"
+   },
+   "subjectOf": {
+    "@id": "https://www.plantgasexchange.com/publications/"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Diurnal model",
+   "url": "https://diurnalmodel.plantgasexchange.com/",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Any (web browser)",
+   "description": "Diurnal leaf photosynthesis simulation with a constant boundary layer conductance in a greenhouse.",
+   "isPartOf": {
+    "@id": "https://www.plantgasexchange.com/#project"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Profile model",
+   "url": "https://profilemodel.plantgasexchange.com/",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Any (web browser)",
+   "description": "Steady state leaf photosynthesis simulation with a vertical profile of environmental variation in a field crop canopy.",
+   "isPartOf": {
+    "@id": "https://www.plantgasexchange.com/#project"
+   }
+  }
+ ]
+}
+</script>
+
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,6 +94,19 @@
       <a class="btn" href="https://profilemodel.plantgasexchange.com">Profile model</a>
     </div>
   </div>
+  <h2>About the project</h2>
+  <p>Beyond the Boundary is a research project at Wageningen University &amp; Research (Horticulture and Product Physiology), led by Dr. Silvère Vialet-Chabrand. It is funded by the Dutch Research Council (NWO) in the Vidi programme (project no. 19652). The full title is <em>Beyond the boundary: smart air circulation strategies for improved light and energy use efficiency in controlled environment agriculture</em>.</p>
+  <h3>Purpose</h3>
+  <p>Every leaf is surrounded by a thin layer of still air, the leaf boundary layer. Carbon dioxide has to diffuse through this layer to reach the stomata, and in a fast-growing crop in a greenhouse or vertical farm this slow diffusion can limit photosynthesis. Growers mostly compensate by adding CO₂ to the air, which does not fit the aim of CO₂-neutral greenhouses.</p>
+  <p>The project studies whether controlled air circulation inside the canopy can keep CO₂ concentrations high and uniform at the leaf surface, so that photosynthesis and yield improve with less supplied CO₂. Air movement also changes the leaf temperature, transpiration and water use, so the project looks at how all of these respond together to wind and air circulation in controlled environments.</p>
+  <h3>About the models on this site</h3>
+  <p>The two interactive models couple a biochemical photosynthesis model (Farquhar, von Caemmerer and Berry), a stomatal conductance model and a leaf energy balance. They calculate how boundary layer conductance, stomatal conductance, mesophyll conductance, leaf temperature and photosynthesis depend on wind speed, leaf size, light, temperature, humidity and CO₂. Both run entirely in your browser, and every input can be changed.</p>
+  <ul>
+    <li><a href="https://diurnalmodel.plantgasexchange.com">Diurnal model</a>: simulates leaf photosynthesis, stomatal conductance and leaf temperature over one day in a greenhouse, for four values of boundary layer conductance.</li>
+    <li><a href="https://profilemodel.plantgasexchange.com">Profile model</a>: calculates steady state photosynthesis, stomatal conductance and leaf temperature at each height in a wheat canopy, using measured vertical profiles of wind, temperature, humidity and CO₂, and compares the calculated boundary layer conductance with an infinite one.</li>
+  </ul>
+  <h3>How to cite</h3>
+  <p>Dupont, K., van Den Berg, T., Zhang, J., Moene, A. F., &amp; Vialet-Chabrand, S. R. (2025). Beyond the boundary: a new road to improve photosynthesis by wind. Journal of Experimental Botany, 76(20), 5791–5813. <a href="https://doi.org/10.1093/jxb/eraf325">https://doi.org/10.1093/jxb/eraf325</a>. See all <a href="publications/">publications</a>.</p>
   <details class="faq">
   <summary>Model schematic</summary>
   <figure>
